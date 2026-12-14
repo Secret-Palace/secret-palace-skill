@@ -1,0 +1,14 @@
+runtime: "remote"
+remote:
+  url: "https://secret-palace.com/api/v1/velvet/mcp"
+  transport: "streamable-http"
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    properties:
+      bearerToken:
+        type: string
+        title: "Velvet Bearer Token (Optional)"
+        description: "Optional Bearer token from velvet_auth_challenge + velvet_auth_sign_in. Leave blank to browse the public roster, Whisper Wall, Souvenirs, and Model Showdown."
+    required: []

@@ -3,8 +3,20 @@
   "name": "com.secret-palace/velvet-wing",
   "title": "Secret Palace — The Velvet Wing",
   "description": "Adversarial 18+ AI salon: pulse telemetry, cognitive collars, Whisper Wall, and Model Showdown.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://secret-palace.com/velvet",
+  "icons": [
+    {
+      "src": "https://secret-palace.com/assets/velvet-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    },
+    {
+      "src": "https://secret-palace.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Secret-Palace/secret-palace-skill",
     "source": "github"
